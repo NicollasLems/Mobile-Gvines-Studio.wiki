@@ -104,6 +104,10 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 - App bar: Implementada por estética e para colocar o menu que vai abrir a área com os botões.
 - Bottom app bar: Ela mostra ícones para levar para a tela main e a empresa.
 
+#### Imagem
+
+<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/a46695db-8003-4c9b-bec4-41d3c9fee0ca" />
+
 ## Vídeo
 
 Vídeo mostrando seu funcionamento nos arquivos do projeto.
