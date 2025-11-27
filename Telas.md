@@ -14,6 +14,12 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 - App bar: Implementada por estética e para colocar o menu que vai abrir a área com os botões.
 - Bottom app bar: Ela mostra ícones para levar para a tela main e a empresa.
 
+#### Imagem
+
+<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/5c51618c-3064-4911-b21c-1506583f68f0" />
+
+<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/0717a88d-509f-4617-b053-0d3a5569b278" />
+
 ### Tela sobre o jogo
 
 Essa tela mostra a imagem da capa do jogo da nossa empresa e sua sinopse para introduzir ao usuário sobre o projeto que foi usado para criar o aplicativo.<p></p>
@@ -26,6 +32,10 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 - Text: Mostra a sinopse do jogo.
 - App bar: Implementada por estética e para colocar o menu que vai abrir a área com os botões.
 - Bottom app bar: Ela mostra ícones para levar para a tela main e a empresa.
+
+#### Imagem
+
+<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/90fc8353-ea3d-4721-acce-e0136599bed5" />
 
 ### Tela personagens
 
@@ -41,6 +51,10 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 - App bar: Implementada por estética e para colocar o menu que vai abrir a área com os botões.
 - Bottom app bar: Ela mostra ícones para levar para a tela main e a empresa.
 
+#### Imagem
+
+<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/cb1ce920-b4bd-4c45-abca-34b8e11cb12d" />
+
 ### Tela cenários
 
 Essa tela mostra uma lista de cards com o nome de cada fase do jogo que quando clicado leva para uma tela com imagens e descrições da fase selecionada.<p></p>
@@ -55,6 +69,10 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 - App bar: Implementada por estética e para colocar o menu que vai abrir a área com os botões.
 - Bottom app bar: Ela mostra ícones para levar para a tela main e a empresa.
 
+#### Imagem
+
+<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/c39e97a6-1b68-4f9d-91ac-0952a1e41525" />
+
 ### Tela empresa
 
 Essa tela mostra um texto explicando sobre a empresa e uma imagem de seus integrantes buscando introduzir o usuário à equipe e mais em baixo uma imagem e texto sobre o mascote da empresa.<p></p>
@@ -67,6 +85,11 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 - Text: Mostra as informações da empresa e sobre o mascote da empresa.
 - App bar: Implementada por estética e para colocar o menu que vai abrir a área com os botões.
 - Bottom app bar: Ela mostra ícones para levar para a tela main e a empresa.
+
+#### Imagem
+
+<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/ee31fb69-f56e-4a5a-ac8e-5e2945f9b381" />
+<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/a97d943e-197a-4640-91be-819c17c246b1" />
 
 ### Tela info
 
