@@ -112,4 +112,6 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 
 Vídeo mostrando seu funcionamento nos arquivos do projeto.
 
-Motivo: muito grande para visualização.
+
+https://github.com/user-attachments/assets/9b813441-9862-49d5-9d4c-664358497acb
+
