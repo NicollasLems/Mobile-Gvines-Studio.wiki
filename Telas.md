@@ -70,7 +70,7 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 
 ### Tela info
 
-Essa tela recebe todas as informações do json e dos arquivos e mostra de acordo com o card clicado na tela anterior, como exemplo se clicar em um personagem irá mostrar as informações do personagem requerido.
+Essa tela recebe todas as informações do json e dos arquivos e mostra de acordo com o card clicado na tela anterior, como exemplo se clicar em um personagem irá mostrar as informações do personagem requerido.<p></p>
 Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a tela principal e para a tela de empresa e uma barra na parte superior que tem uma foto centralizada e um ícone de menu que abre uma aba que tem uma imagem da logo da empresa e em baixo botões que levam para as telas principais do aplicativo indicadas anteriormente.
 
 #### Widgets
