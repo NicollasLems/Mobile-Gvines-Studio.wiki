@@ -110,3 +110,6 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 
 ## Vídeo
 
+
+https://github.com/user-attachments/assets/96a8faa6-6dd1-4bba-9582-9633f7592f08
+
