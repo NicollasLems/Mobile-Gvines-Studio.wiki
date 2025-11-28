@@ -106,9 +106,7 @@ Essa tela tem uma barra na parte inferior que tem dois ícones que levam para a 
 #### Imagem
 
 <img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/a46695db-8003-4c9b-bec4-41d3c9fee0ca" />
-<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/ec9cbccb-0a9a-4ff4-a135-01fbcebb6d81" />
+<img width="400" height="650" alt="image" src="https://github.com/user-attachments/assets/09ae2d8f-8e9c-41d9-89e4-7128cb4e45ff" />
 
 ## Vídeo
-
-https://github.com/user-attachments/assets/9b813441-9862-49d5-9d4c-664358497acb
 
